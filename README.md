@@ -11,7 +11,6 @@ Synthesis, Timing, Physical Implementation 분야에 특히 관심이 있습니�
 |---|---|
 | [DC_RISC16_FrontEnd_Portfolio.pdf](DC_RISC16_FrontEnd_Portfolio.pdf) | RISC-16 Front-End: RTL 검증, Design Compiler 합성, Formality, 3개 공정 비교, Spec-up |
 | [ICC_RISC16_PnR_Portfolio.pdf](ICC_RISC16_PnR_Portfolio.pdf) | RISC-16 Back-End: IC Compiler II P&R, StarRC, PrimeTime ECO, IC Validator, Formality |
-| [Synopsys_Certificate.pdf](Synopsys_Certificate.pdf) | Synopsys RTL to GDSII Program "ASIC Design" 수료증 (2026.11.27) |
 
 ## Projects
 
@@ -38,6 +37,12 @@ SRAM을 내장한 16비트 RISC 프로세서를 RTL부터 Sign-off까지 구현�
 ### Error Detection Code Block
 - 4-way 최대·최소 비교기와 오류 검출 블록을 합성하고 Floorplan부터 Filler 삽입까지 P&R 전 과정을 수행했습니다.
 - 결과: Routing DRC 0, LVS·Legality·PG PASS, Formality 144/144
+
+## Certificate
+
+Synopsys RTL to GDSII Program "ASIC Design" 수료 (2026.11.27)
+
+![Synopsys Certificate of Completion](Synopsys_Certificate.png)
 
 ## Tools
 
