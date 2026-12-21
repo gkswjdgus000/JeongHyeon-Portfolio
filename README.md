@@ -3,6 +3,7 @@
 청주대학교 전자공학과 졸업예정 · AI 기반 시스템 반도체 설계 교육 이수 (2026.04 ~ 2026.11)
 
 RTL 설계부터 합성, 타이밍 분석, P&R, Sign-off까지 ASIC 설계 전 과정을 직접 수행했습니다.
+
 Synthesis, Timing, Physical Implementation 분야에 특히 관심이 있습니다.
 
 ## Documents
