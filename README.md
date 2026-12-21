@@ -1,7 +1,7 @@
 # RISC-16 SRAM Processor Portfolio
 
 SRAM을 내장한 16비트 RISC 프로세서를 RTL부터 Sign-off까지 구현한 교육 과제의 포트폴리오입니다.
-Front-End(합성)와 Back-End(P&R, 물리 검증) 두 개의 문서로 정리했습니다.
+Front-End와 Back-End 두 개의 문서로 정리했습니다.
 
 ## Documents
 
